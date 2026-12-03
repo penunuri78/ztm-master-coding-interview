@@ -1,2 +1,2 @@
 ﻿// See https://aka.ms/new-console-template for more information
-BigO.BigOScalability();
+CodingExercises.BigO.BigOScalability();
