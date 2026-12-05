@@ -1,4 +1,4 @@
-namespace CodingExercises;
+namespace CodingExercises.BigO;
 
 public partial class BigO
 {
