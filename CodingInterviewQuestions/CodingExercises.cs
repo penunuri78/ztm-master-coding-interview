@@ -84,5 +84,11 @@ public class CodingExercises
         return array2.Any(item => map.Contains(item));
     }
 
-    // But we can improve Bi
+    /*
+    HasCommonItems3 is already the usual fast approach for unsorted arrays: O(a + b) expected time.
+    We can improve its space usage by building the set from the smaller array, rather than always array1.
+    That changes extra space from O(a) to O(min(a, b)), but the time complexity remains O(a + b) in the worst case.
+
+    An empty-array check also avoids building a set when the answer is already known to be false.
+    */
 }
