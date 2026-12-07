@@ -26,12 +26,18 @@
 //     Console.WriteLine("No common items found.");
 // }
 
-var resultCommonItems = CodingExercises.CodingInterviewQuestions.CodingExercises.HasCommonItems3(["a", "b", "c", "x"], ["x", "y", "i"]);
-if (resultCommonItems)
+// var resultCommonItems = CodingExercises.CodingInterviewQuestions.CodingExercises.HasCommonItems3(["a", "b", "c", "x"], ["x", "y", "i"]);
+// if (resultCommonItems)
+// {
+//     Console.WriteLine("Found common items.");
+// }
+// else
+// {
+//     Console.WriteLine("No common items found.");
+// }
+
+var resultArrays = CodingExercises.Arrays.StaticArrays.Splice(["a", "b", "c", "d"], 2);
+foreach (var item in resultArrays)
 {
-    Console.WriteLine("Found common items.");
-}
-else
-{
-    Console.WriteLine("No common items found.");
+    Console.WriteLine(item);
 }

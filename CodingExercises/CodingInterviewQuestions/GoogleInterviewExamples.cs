@@ -1,6 +1,6 @@
 namespace CodingExercises.CodingInterviewQuestions;
 
-public partial class GoogleInterviewExamples
+public class GoogleInterviewExamples
 {
     /*
     Given an array of integers, return true if there are two numbers that add up to a specific target sum.
