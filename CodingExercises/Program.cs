@@ -36,8 +36,46 @@
 //     Console.WriteLine("No common items found.");
 // }
 
-var resultArrays = CodingExercises.Arrays.StaticArrays.Splice(["a", "b", "c", "d"], 2);
-foreach (var item in resultArrays)
+// var resultArrays = CodingExercises.Arrays.StaticArrays.Splice(["a", "b", "c", "d"], 2);
+// foreach (var item in resultArrays)
+// {
+//     Console.WriteLine(item);
+// }
+
+// var arrayFromScratch = new CodingExercises.Arrays.ArrayFromScratch.MyArray<object>();
+// arrayFromScratch.Push("Hi");
+// arrayFromScratch.Push("You");
+// arrayFromScratch.Push("!");
+
+// if (arrayFromScratch.TryPop(out var item))
+//     Console.WriteLine(item + " got deleted.");
+// else
+//     Console.WriteLine("Array is empty");
+
+// if (arrayFromScratch.TryGet(0, out var value))
+// {
+//     Console.WriteLine(value ?? "null");
+// }
+// else
+// {
+//     Console.WriteLine("Index is out of range");
+// }
+
+// arrayFromScratch.Print();
+
+// if (arrayFromScratch.TryPop(out var item2))
+//     Console.WriteLine(item2 + " got deleted.");
+// else
+//     Console.WriteLine("Array is empty");
+
+// arrayFromScratch.Delete(1);
+
+// arrayFromScratch.Print();
+// ######################################
+
+// ######### MERGE SORTED ARRAYS ########
+var mergedArrays = CodingExercises.CodingInterviewQuestions.MergeSortedArrays.Merge2([6, 8, 20, 30, 31], [1, 4, 30]);
+foreach (var item in mergedArrays)
 {
-    Console.WriteLine(item);
+    Console.Write(item + ", ");
 }

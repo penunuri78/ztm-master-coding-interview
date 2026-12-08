@@ -1,0 +1,22 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "CodingExercises",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/CodingExercises/CodingExercises.csproj"
+        },
+        {
+            "name": "C#: CodingExercises.Tests [CodingExercises.Tests]",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "C:\\Dev\\Personal\\Courses\\ZTM-MCI\\ztm-master-coding-interview\\Tests\\CodingExercises.Tests\\CodingExercises.Tests.csproj",
+            "launchProfileName": "CodingExercises.Tests",
+            "launchConfigurationId": "CodingExercises.Tests"
+        }
+    ]
+}

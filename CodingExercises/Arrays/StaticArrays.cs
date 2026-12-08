@@ -169,5 +169,4 @@ public class StaticArrays
 
         return newStrings;
     }
-
 }
