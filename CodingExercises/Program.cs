@@ -74,8 +74,15 @@
 // ######################################
 
 // ######### MERGE SORTED ARRAYS ########
-var mergedArrays = CodingExercises.CodingInterviewQuestions.MergeSortedArrays.Merge2([6, 8, 20, 30, 31], [1, 4, 30]);
-foreach (var item in mergedArrays)
+// var mergedArrays = CodingExercises.CodingInterviewQuestions.MergeSortedArrays.Merge2([6, 8, 20, 30, 31], [1, 4, 30]);
+// foreach (var item in mergedArrays)
+// {
+//     Console.Write(item + ", ");
+// }
+
+// ######### ARRAYS CODING CHALLENGES ########
+var result = CodingExercises.CodingInterviewQuestions.Arrays.TwoSum([3, 3], 6);
+foreach (var item in result)
 {
     Console.Write(item + ", ");
 }
