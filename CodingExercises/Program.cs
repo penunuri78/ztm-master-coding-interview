@@ -81,8 +81,15 @@
 // }
 
 // ######### ARRAYS CODING CHALLENGES ########
-var result = CodingExercises.CodingInterviewQuestions.Arrays.TwoSum([3, 3], 6);
-foreach (var item in result)
+var result1 = CodingExercises.CodingInterviewQuestions.Arrays.TwoSum([3, 3], 6);
+Console.WriteLine("*** TwoSum: ***");
+foreach (var item in result1)
 {
     Console.Write(item + ", ");
 }
+Console.WriteLine();
+Console.WriteLine();
+
+var result2 = CodingExercises.CodingInterviewQuestions.Arrays.MaxSubArray([10, 7, 9, 8, 14]);
+Console.WriteLine("*** MaxSubArray: ***");
+Console.WriteLine(result2);
