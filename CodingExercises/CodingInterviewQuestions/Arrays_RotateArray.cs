@@ -93,5 +93,7 @@ public partial class Arrays
         {
             nums[i] = rotatedArray[i];
         }
+
+        return nums;
     }
 }
