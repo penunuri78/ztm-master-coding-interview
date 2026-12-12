@@ -111,11 +111,28 @@
 // Console.WriteLine();
 // Console.WriteLine();
 
-var result5 = CodingExercises.CodingInterviewQuestions.Arrays.RotateArray([1, 2, 3, 4, 5, 6, 7], 3);
-Console.WriteLine("*** Rotate Array: ***");
-foreach (var item in result5)
-{
-    Console.Write(item + ", ");
-}
+// var result5 = CodingExercises.CodingInterviewQuestions.Arrays.RotateArray([1, 2, 3, 4, 5, 6, 7], 3);
+// Console.WriteLine("*** Rotate Array: ***");
+// foreach (var item in result5)
+// {
+//     Console.Write(item + ", ");
+// }
+// Console.WriteLine();
+// Console.WriteLine();
+
+var result6 = CodingExercises.CodingInterviewQuestions.Arrays.LongestWord_BruteForce_Variant1("$I love programming in CSharp");
+Console.WriteLine("*** Longest Word: ***");
+Console.WriteLine($"LongestWord (Brute Force Variant 1): {result6}");
+Console.WriteLine();
+
+var result7 = CodingExercises.CodingInterviewQuestions.Arrays.LongestWord_BruteForce_Variant2("$I love programming in CSharp");
+Console.WriteLine($"LongestWord (Brute Force Variant 2): {result7}");
+Console.WriteLine();
+
+var result8 = CodingExercises.CodingInterviewQuestions.Arrays.LongestWord_Indices("$I love programming in CSharp");
+Console.WriteLine($"LongestWord (Indices): {result8}");
+Console.WriteLine();
+
+
 Console.WriteLine();
 Console.WriteLine();
