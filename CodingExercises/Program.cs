@@ -81,15 +81,41 @@
 // }
 
 // ######### ARRAYS CODING CHALLENGES ########
-var result1 = CodingExercises.CodingInterviewQuestions.Arrays.TwoSum([3, 3], 6);
-Console.WriteLine("*** TwoSum: ***");
-foreach (var item in result1)
+// var result1 = CodingExercises.CodingInterviewQuestions.Arrays.TwoSum([3, 3], 6);
+// Console.WriteLine("*** TwoSum: ***");
+// foreach (var item in result1)
+// {
+//     Console.Write(item + ", ");
+// }
+// Console.WriteLine();
+// Console.WriteLine();
+
+// var result2 = CodingExercises.CodingInterviewQuestions.Arrays.MaxSubArray([10, 7, 9, 8, 14]);
+// Console.WriteLine("*** MaxSubArray: ***");
+// Console.WriteLine(result2);
+// Console.WriteLine();
+// Console.WriteLine();
+
+// var result3 = CodingExercises.CodingInterviewQuestions.Arrays.MoveZeroes([0, 1, 0, 3, 12]);
+// Console.WriteLine("*** Move Zeroes: ***");
+// foreach (var item in result3)
+// {
+//     Console.Write(item + ", ");
+// }
+// Console.WriteLine();
+// Console.WriteLine();
+
+// var result4 = CodingExercises.CodingInterviewQuestions.Arrays.ContainsDuplicate([1, 2, 3, 4]);
+// Console.WriteLine("*** Contains Duplicate: ***");
+// Console.WriteLine(result4.ToString());
+// Console.WriteLine();
+// Console.WriteLine();
+
+var result5 = CodingExercises.CodingInterviewQuestions.Arrays.RotateArray([1, 2, 3, 4, 5, 6, 7], 3);
+Console.WriteLine("*** Rotate Array: ***");
+foreach (var item in result5)
 {
     Console.Write(item + ", ");
 }
 Console.WriteLine();
 Console.WriteLine();
-
-var result2 = CodingExercises.CodingInterviewQuestions.Arrays.MaxSubArray([10, 7, 9, 8, 14]);
-Console.WriteLine("*** MaxSubArray: ***");
-Console.WriteLine(result2);
