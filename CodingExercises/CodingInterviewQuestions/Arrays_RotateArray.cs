@@ -91,10 +91,7 @@ public partial class Arrays
         // This is just a hack.
         for (int i = 0; i < nums.Length; i++)
         {
-            expectedDestinationDictionary.TryGetValue(i, out int destinationIndex);
-            nums[i] = nums[destinationIndex];
+            nums[i] = rotatedArray[i];
         }
-        return nums;
-
     }
 }
