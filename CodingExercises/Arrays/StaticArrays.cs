@@ -1,6 +1,6 @@
 namespace CodingExercises.Arrays;
 
-public class StaticArrays
+public partial class Arrays
 {
     /*
     private static readonly string[] strings = ["a", "b", "c", "d"];

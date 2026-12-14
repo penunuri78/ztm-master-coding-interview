@@ -1,6 +1,6 @@
 using System;
 
-namespace CodingExercises.CodingInterviewQuestions;
+namespace CodingExercises.Arrays;
 
 public partial class Arrays
 {

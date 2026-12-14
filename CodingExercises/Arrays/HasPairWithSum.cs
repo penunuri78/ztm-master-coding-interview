@@ -1,8 +1,9 @@
-namespace CodingExercises.CodingInterviewQuestions;
+namespace CodingExercises.Arrays;
 
-public class GoogleInterviewExamples
+public partial class Arrays
 {
     /*
+    ** Google Mock Interview **
     Given an array of integers, return true if there are two numbers that add up to a specific target sum.
     This is a common interview question and can be solved in O(n) time using a hash set to track complements.
     
@@ -38,7 +39,7 @@ public class GoogleInterviewExamples
     The loop takes O(n) time and uses O(1) extra space. But if the data isn’t sorted, the pointer decisions aren’t reliable. 
     Sorting it first takes O(n log n) time.
     */
-    public static bool HasPairWithSumSorted(int[] data, int sum)
+    public static bool HasPairWithSum_Sorted(int[] data, int sum)
     {
         int low = 0;
         int high = data.Length - 1;
@@ -87,7 +88,7 @@ public class GoogleInterviewExamples
     A HashSet<int> uses hashing to make `Contains` and `Add` fast on average. This makes the algorithm O(n) time on average,
     with O(n) extra space.
     */
-    public static bool HasPairWithSumUnsorted(IEnumerable<int> data, int sum)
+    public static bool HasPairWithSum_Unsorted(IEnumerable<int> data, int sum)
     {
         var complements = new HashSet<int>();
 

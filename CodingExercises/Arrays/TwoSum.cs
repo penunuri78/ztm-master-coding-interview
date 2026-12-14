@@ -2,7 +2,7 @@ using System;
 using System.Collections;
 using System.IO.Pipes;
 
-namespace CodingExercises.CodingInterviewQuestions;
+namespace CodingExercises.Arrays;
 
 public partial class Arrays
 {

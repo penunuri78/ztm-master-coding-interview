@@ -1,6 +1,6 @@
-namespace CodingExercises.CodingInterviewQuestions;
+namespace CodingExercises.Arrays;
 
-public class CodingExercises
+public partial class Arrays
 {
     // Given 2 arrays, create a function that let's a user know (true/false) whether these two arrays contain any common items
     // For Example:
@@ -18,7 +18,7 @@ public class CodingExercises
     // With 2 nested for loops and 2 different arrays that could be of different sizes, we will have O(a * b) in the worst-case.
     //  That is inefficient, and we want to avoid that.
     // Big O(a * b)
-    public static bool HasCommonItemsNestedLoops(string[] array1, string[] array2)
+    public static bool HasCommonItems_NestedLoops(string[] array1, string[] array2)
     {
         for (int i = 0; i < array1.Length; i++)
         {
@@ -45,7 +45,7 @@ public class CodingExercises
 
     // Big O(a + b) - Time complexity
     // O(a) - Space complexity
-    public static bool HasCommonItems2(string[] array1, string[] array2)
+    public static bool HasCommonItems_2(string[] array1, string[] array2)
     {
         // loop through first array and create object where properties === items in the array
         var map = new Dictionary<string, bool>();
@@ -77,7 +77,7 @@ public class CodingExercises
     // We can make the code for Big O(a + b) more readable, similar to Javascript's `some` method, by using LINQ in C#.
     // Big O(a + b)
     // O(a) - Space complexity
-    public static bool HasCommonItems3(string[] array1, string[] array2)
+    public static bool HasCommonItems_3(string[] array1, string[] array2)
     {
         var map = new HashSet<string>(array1);
 

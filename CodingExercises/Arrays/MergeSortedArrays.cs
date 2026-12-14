@@ -1,8 +1,8 @@
 using System;
 
-namespace CodingExercises.CodingInterviewQuestions;
+namespace CodingExercises.Arrays;
 
-public class MergeSortedArrays
+public partial class Arrays
 {
     /*
     Given two sorted arrays, merge them into a single sorted array.
@@ -18,7 +18,7 @@ public class MergeSortedArrays
     It used O(n + m) space for the result array and O(1) auxiliary space beyond that array. 
     The rewrite kept the same Big O and simplified how the remaining elements are copied.
     */
-    public static int[] Merge1(int[] array1, int[] array2)
+    public static int[] MergeSortedArrays_Merge1(int[] array1, int[] array2)
     {
         int[] mergedArray = new int[array1.Length + array2.Length];
 
@@ -81,7 +81,7 @@ public class MergeSortedArrays
 
     // A better implementation would be:
     // Time: O(n + m), Space: O(n + m), where n and m are the input lengths.
-    public static int[] Merge2(int[] array1, int[] array2)
+    public static int[] MergeSortedArrays_Merge2(int[] array1, int[] array2)
     {
         if (array1.Length == 0 && array2.Length == 0)
         {

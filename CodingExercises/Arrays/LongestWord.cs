@@ -2,7 +2,7 @@ using System;
 using System.Text;
 using System.Text.RegularExpressions;
 
-namespace CodingExercises.CodingInterviewQuestions;
+namespace CodingExercises.Arrays;
 
 public partial class Arrays
 {

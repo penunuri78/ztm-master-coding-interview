@@ -87,7 +87,7 @@
 // }
 #endregion
 
-#region ################################# ARRAYS EXERCISES - CODING CHALLENGES ########
+#region ################################# ARRAYS EXERCISES - CODING CHALLENGES #######################
 Console.WriteLine("*** TwoSum: ***");
 var result1 = CodingExercises.Arrays.Arrays.TwoSum([3, 3], 6);
 foreach (var item in result1)

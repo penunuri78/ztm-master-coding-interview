@@ -2,7 +2,7 @@ using System;
 
 namespace CodingExercises.Arrays;
 
-public class ArrayFromScratch
+public partial class Arrays
 {
     /*
     Build an array from scratch, without using the built-in array data structure.

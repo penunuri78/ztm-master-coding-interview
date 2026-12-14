@@ -1,10 +1,10 @@
-namespace CodingExercises.CodingInterviewQuestions;
+namespace CodingExercises.Arrays;
 
-public class ReverseString
+public partial class Arrays
 {
     // My implementation. Naive. It's O(n) time complexity and O(n) space complexity.
     //  It creates a new string in memory.
-    public static string Reverse1(string input)
+    public static string ReverseString_Reverse1(string input)
     {
         if (string.IsNullOrEmpty(input))
         {
@@ -21,7 +21,7 @@ public class ReverseString
     }
 
     // Alternative implementation using built-in methods. It's O(n) time complexity and O(n) space complexity.
-    public static string Reverse2(string input)
+    public static string ReverseString_Reverse2(string input)
     {
         if (string.IsNullOrEmpty(input))
         {
@@ -34,7 +34,7 @@ public class ReverseString
     }
 
     // Another alternative implementation using LINQ. It's O(n) time complexity and O(n) space complexity.
-    public static string Reverse3(string input)
+    public static string ReverseString_Reverse3(string input)
     {
         if (string.IsNullOrEmpty(input))
         {
@@ -45,7 +45,7 @@ public class ReverseString
     }
 
     // In-place reversal using a character array. It's O(n) time complexity and O(n) space complexity.
-    public static string ReverseInPlace(string input)
+    public static string ReverseString_ReverseInPlace(string input)
     {
         if (string.IsNullOrEmpty(input))
         {
@@ -73,7 +73,7 @@ public class ReverseString
     // Recursive implementation. It's O(n) time complexity and O(n) space complexity due to the call stack.
     // We should avoid using this implementation. 
     // Slicing and concatenating strings at every recursive step can make it O(n²) time, with O(n) call-stack space.
-    public static string ReverseRecursive(string input)
+    public static string ReverseString_ReverseRecursive(string input)
     {
         if (string.IsNullOrEmpty(input))
         {
@@ -85,6 +85,6 @@ public class ReverseString
             return input;
         }
 
-        return input[^1] + ReverseRecursive(input[..^1]);
+        return input[^1] + ReverseString_ReverseRecursive(input[..^1]);
     }
 }
