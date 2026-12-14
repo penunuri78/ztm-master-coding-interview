@@ -27,6 +27,9 @@ public partial class Arrays
     */
     public static int[] MoveZeroes(int[] nums)
     {
+        // O(n) time and uses O(1) extra space.
+        // Both indices only move forward through the array, so the loop does work proportional
+        // to the array length. The swaps happen in place and use only a temporary variable
         int startIndex = 0;
         int endIndex = 0;
         while (endIndex < nums.Length)

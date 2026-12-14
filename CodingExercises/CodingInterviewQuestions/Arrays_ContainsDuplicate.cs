@@ -45,6 +45,9 @@ public partial class Arrays
 
         // return false;
 
+        //O(n) time on average and O(n) extra space.
+        // It scans the array once. Each HashSet lookup and insertion is O(1) on average,
+        // and the set can store up to n distinct values. It may return early when it finds a duplicate.
         var visitedElements = new HashSet<int>();
         for (int i = 0; i < nums.Length; i++)
         {

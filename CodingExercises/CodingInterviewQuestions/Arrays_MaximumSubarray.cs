@@ -54,7 +54,9 @@ public partial class Arrays
     */
     public static int MaxSubArray(int[] nums)
     {
-        // Naive approach. It throws "Time Limit Exceeded" in LeetCode.
+        // Naive approach. 
+        // O(n^2) time, since the nested loops examine all possible subarrays. Extra space is O(1).
+        // It throws "Time Limit Exceeded" in LeetCode.
         // int maxSum = nums[0];
         // for (int i = 0; i < nums.Length; i++)
         // {
@@ -69,6 +71,8 @@ public partial class Arrays
         //     }
         // }
 
+        // O(n) time.
+        // Kadane’s algorithm: since it scans the array once. Extra space is O(1).
         int currentSum = nums[0];
         int maxSum = nums[0];
         for (int i = 1; i < nums.Length; i++)

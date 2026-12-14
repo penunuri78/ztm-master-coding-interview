@@ -72,7 +72,13 @@ public partial class Arrays
 
         // throw new InvalidOperationException("Invalid Operation");
 
-        // With Dictionary
+        // With Dictionary -> O(n). It iterates the array only once,
+        // and for each value uses TryGetValue to check if a complement is on the dictionary.
+        // The lookups and insertions are O(1).
+        // Space complexity is now O(n), though, because it can store up to 1 element for each
+        // item.
+        // One problem with this approach is the chance of Hash colision, that may degrade the solution
+        // to O(n^2).
         var seenNumbers = new Dictionary<int, int>();
         for (int i = 0; i < nums.Length; i++)
         {

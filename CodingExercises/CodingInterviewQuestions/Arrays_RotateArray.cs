@@ -34,6 +34,12 @@ public partial class Arrays
         */
 
         // Naive Implementation
+        /*
+        O(nk) time: the outer loop runs k - 1 times, and each iteration’s inner loop traverses roughly 
+        n elements. Its extra space is O(1).
+        If k is treated as a fixed constant, that simplifies to O(n); 
+        when k varies with the input, use O(nk).
+        */
         // var previousValue = nums[0];
         // for (int r = 0; r < k - 1; r++)
         // {
@@ -49,7 +55,13 @@ public partial class Arrays
         //     previousValue = nums[0];
         // }
 
-        // Second naive solution. Even when we reduce the number of loops using MOD, we still have O(n^2).
+        // Second naive solution. 
+        // We can reduce the number of loops using MOD. But this still results in O(n^2)
+        /*
+        k %= n changes the rotation count to k % n, which is always less than n. 
+        Its time is O(n × (k % n)). In the worst case, k % n can be close to n, so this becomes O(n^2).
+        */
+
         // var previousValue = nums[0];
         // We use MOD to determine the number of rotations needed
         // k %= nums.Length;
@@ -67,33 +79,21 @@ public partial class Arrays
         //     previousValue = nums[0];
         // }
 
+        /*
+        O(n) time on average and O(n) extra space.
+        Its loops run sequentially—each over the array —so their costs add: O(n) + O(n) + O(n) = O(n).
+        The dictionary and rotatedArray each use O(n) space.
+        */
         // We use MOD to determine the number of rotations needed
         k %= nums.Length;
-        var expectedDestinationDictionary = new Dictionary<int, int>();
+        var rotatedArray = new int[nums.Length];
         for (int i = 0; i < nums.Length; i++)
         {
             int destinationIndex = (i + k) % nums.Length; // i.e. (0 + 3) % 7 = 3. Again, the hack is to use MOD.
-            //var currentValue = nums[i];
-            //nums[i] = nums[destinationIndex];
-            nums[destinationIndex] = nums[i];
-            expectedDestinationDictionary.Add(i, destinationIndex);
+            rotatedArray[destinationIndex] = nums[i];
         }
 
-        var rotatedArray = new int[nums.Length];
-        foreach (var kvp in expectedDestinationDictionary)
-        {
-            rotatedArray[kvp.Value] = nums[kvp.Key];
-        }
-
-        //return rotatedArray;
-
-        // LeetCode does not allow to return rotatedArray.
-        // This is just a hack.
-        for (int i = 0; i < nums.Length; i++)
-        {
-            nums[i] = rotatedArray[i];
-        }
-
+        Array.Copy(rotatedArray, nums, nums.Length);
         return nums;
     }
 }
