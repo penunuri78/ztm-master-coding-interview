@@ -88,59 +88,97 @@
 #endregion
 
 #region ################################# ARRAYS EXERCISES - CODING CHALLENGES #######################
-Console.WriteLine("*** TwoSum: ***");
-var result1 = CodingExercises.Arrays.Arrays.TwoSum([3, 3], 6);
-foreach (var item in result1)
-{
-    Console.Write(item + ", ");
-}
-Console.WriteLine();
-Console.WriteLine();
+// Console.WriteLine("*** TwoSum: ***");
+// var result1 = CodingExercises.Arrays.Arrays.TwoSum([3, 3], 6);
+// foreach (var item in result1)
+// {
+//     Console.Write(item + ", ");
+// }
+// Console.WriteLine();
+// Console.WriteLine();
 
-Console.WriteLine("*** MaxSubArray: ***");
-var result2 = CodingExercises.Arrays.Arrays.MaxSubArray([10, 7, 9, 8, 14]);
-Console.WriteLine(result2);
-Console.WriteLine();
-Console.WriteLine();
+// Console.WriteLine("*** MaxSubArray: ***");
+// var result2 = CodingExercises.Arrays.Arrays.MaxSubArray([10, 7, 9, 8, 14]);
+// Console.WriteLine(result2);
+// Console.WriteLine();
+// Console.WriteLine();
 
-Console.WriteLine("*** Move Zeroes: ***");
-var result3 = CodingExercises.Arrays.Arrays.MoveZeroes([0, 1, 0, 3, 12]);
-foreach (var item in result3)
-{
-    Console.Write(item + ", ");
-}
-Console.WriteLine();
-Console.WriteLine();
+// Console.WriteLine("*** Move Zeroes: ***");
+// var result3 = CodingExercises.Arrays.Arrays.MoveZeroes([0, 1, 0, 3, 12]);
+// foreach (var item in result3)
+// {
+//     Console.Write(item + ", ");
+// }
+// Console.WriteLine();
+// Console.WriteLine();
 
-Console.WriteLine("*** Contains Duplicate: ***");
-var result4 = CodingExercises.Arrays.Arrays.ContainsDuplicate([1, 2, 3, 4]);
-Console.WriteLine(result4.ToString());
-Console.WriteLine();
-Console.WriteLine();
+// Console.WriteLine("*** Contains Duplicate: ***");
+// var result4 = CodingExercises.Arrays.Arrays.ContainsDuplicate([1, 2, 3, 4]);
+// Console.WriteLine(result4.ToString());
+// Console.WriteLine();
+// Console.WriteLine();
 
-Console.WriteLine("*** Rotate Array: ***");
-var result5 = CodingExercises.Arrays.Arrays.RotateArray([1, 2, 3, 4, 5, 6, 7], 3);
-foreach (var item in result5)
-{
-    Console.Write(item + ", ");
-}
-Console.WriteLine();
-Console.WriteLine();
+// Console.WriteLine("*** Rotate Array: ***");
+// var result5 = CodingExercises.Arrays.Arrays.RotateArray([1, 2, 3, 4, 5, 6, 7], 3);
+// foreach (var item in result5)
+// {
+//     Console.Write(item + ", ");
+// }
+// Console.WriteLine();
+// Console.WriteLine();
 
-Console.WriteLine("*** Longest Word: ***");
-var result6 = CodingExercises.Arrays.Arrays.LongestWord_BruteForce_Variant1("$I love programming in CSharp");
-Console.WriteLine($"LongestWord (Brute Force Variant 1): {result6}");
-Console.WriteLine();
+// Console.WriteLine("*** Longest Word: ***");
+// var result6 = CodingExercises.Arrays.Arrays.LongestWord_BruteForce_Variant1("$I love programming in CSharp");
+// Console.WriteLine($"LongestWord (Brute Force Variant 1): {result6}");
+// Console.WriteLine();
 
-var result7 = CodingExercises.Arrays.Arrays.LongestWord_BruteForce_Variant2("$I love programming in CSharp");
-Console.WriteLine($"LongestWord (Brute Force Variant 2): {result7}");
-Console.WriteLine();
+// var result7 = CodingExercises.Arrays.Arrays.LongestWord_BruteForce_Variant2("$I love programming in CSharp");
+// Console.WriteLine($"LongestWord (Brute Force Variant 2): {result7}");
+// Console.WriteLine();
 
-var result8 = CodingExercises.Arrays.Arrays.LongestWord_Indices("$I love programming in CSharp");
-Console.WriteLine($"LongestWord (Indices): {result8}");
-Console.WriteLine();
+// var result8 = CodingExercises.Arrays.Arrays.LongestWord_Indices("$I love programming in CSharp");
+// Console.WriteLine($"LongestWord (Indices): {result8}");
+// Console.WriteLine();
 
 
+// Console.WriteLine();
+// Console.WriteLine();
+#endregion
+
+#region ################################# HASH EXERCISES #############################################
+Console.WriteLine("*** HASH EXERCISES: ***");
+// //var table = new CodingExercises.Hash.Hash.Custom_HashTable(2); // Simulates a collision
+// var table = new CodingExercises.Hash.Hash.Custom_HashTable(50);
+// table.Set("grapes", 10000);
+// table.Set("apples", 54);
+// table.Set("oranges", 2);
+// var getResult = table.Get("apples");
+// Console.WriteLine($"Get result: {getResult}");
+
+// var getKeysResult = table.Keys();
+// Console.Write($"GetKeys result: ");
+// foreach (var gkr in getKeysResult)
+// {
+//     Console.Write($"{gkr} ,");
+// }
+
+var naiveResult1 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 5, 1, 2, 3, 5, 1, 2, 4]); // 2
+var naiveResult2 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 1, 1, 2, 3, 5, 1, 2, 4]); // 1
+var naiveResult3 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 3, 4, 5]); // Undefined
+var naiveResult4 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([]); // Undefined
+Console.WriteLine($"FirstRecurringCharacter Naive 1: {(naiveResult1 is not null ? naiveResult1 : "Undefined")}");
+Console.WriteLine($"FirstRecurringCharacter Naive 2: {(naiveResult2 is not null ? naiveResult2 : "Undefined")}");
+Console.WriteLine($"FirstRecurringCharacter Naive 3: {(naiveResult3 is not null ? naiveResult3 : "Undefined")}");
+Console.WriteLine($"FirstRecurringCharacter Naive 4: {(naiveResult4 is not null ? naiveResult4 : "Undefined")}");
+
+var hashResult1 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 5, 1, 2, 3, 5, 1, 2, 4]); // 2
+var hashResult2 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 1, 1, 2, 3, 5, 1, 2, 4]); // 1
+var hashResult3 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 3, 4, 5]); // Undefined
+var hashResult4 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([]); // Undefined
+Console.WriteLine($"FirstRecurringCharacter Naive 1: {(hashResult1 is not null ? hashResult1 : "Undefined")}");
+Console.WriteLine($"FirstRecurringCharacter Naive 2: {(hashResult2 is not null ? hashResult2 : "Undefined")}");
+Console.WriteLine($"FirstRecurringCharacter Naive 3: {(hashResult3 is not null ? hashResult3 : "Undefined")}");
+Console.WriteLine($"FirstRecurringCharacter Naive 4: {(hashResult4 is not null ? hashResult4 : "Undefined")}");
 Console.WriteLine();
 Console.WriteLine();
 #endregion

@@ -28,8 +28,8 @@ public class ArraysTests
         string[] input = ["a", "b", "c", "d"];
 
         var result = omitCount
-            ? Arrays.StaticArrays.Splice(input, index)
-            : Arrays.StaticArrays.Splice(input, index, count, newElement);
+            ? Arrays.Arrays.Splice(input, index)
+            : Arrays.Arrays.Splice(input, index, count, newElement);
 
         var expected = expectedItems.Length == 0 ? Array.Empty<string>() : expectedItems.Split(',');
         Assert.Equal(expected, result);

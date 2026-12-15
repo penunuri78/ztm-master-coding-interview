@@ -77,7 +77,7 @@ public partial class Arrays
         // The lookups and insertions are O(1).
         // Space complexity is now O(n), though, because it can store up to 1 element for each
         // item.
-        // One problem with this approach is the chance of Hash colision, that may degrade the solution
+        // One problem with this approach is the chance of Hash collision, that may degrade the solution
         // to O(n^2).
         var seenNumbers = new Dictionary<int, int>();
         for (int i = 0; i < nums.Length; i++)
