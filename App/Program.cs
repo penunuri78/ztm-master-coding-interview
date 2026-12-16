@@ -103,6 +103,11 @@
 // Console.WriteLine();
 // Console.WriteLine();
 
+// Console.WriteLine("*** Max Profit: ***");
+// CodingExercises.Arrays.Arrays.BestTimeToBuyAndSellStock([10, 7, 9, 8, 14]);
+// Console.WriteLine();
+// Console.WriteLine();
+
 // Console.WriteLine("*** Move Zeroes: ***");
 // var result3 = CodingExercises.Arrays.Arrays.MoveZeroes([0, 1, 0, 3, 12]);
 // foreach (var item in result3)
@@ -186,8 +191,8 @@
 #region ################################# LINKED LISTS EXERCISES #####################################
 
 #region [SINGLY LIKED LISTS]
-Console.WriteLine("*** SINGLY LINKED LISTS: ***");
-var customSinglyLinkedList = new CodingExercises.LinkedLists.LinkedLists.CustomSinglyLinkedList(10); // 10 --> null
+// Console.WriteLine("*** SINGLY LINKED LISTS: ***");
+// var customSinglyLinkedList = new CodingExercises.LinkedLists.LinkedLists.CustomSinglyLinkedList(10); // 10 --> null
 
 // customSinglyLinkedList.Append(5);  // 10 --> 5 --> null
 // customSinglyLinkedList.Append(16);  // 10 --> 5 --> 16 --> null
@@ -230,10 +235,10 @@ var customSinglyLinkedList = new CodingExercises.LinkedLists.LinkedLists.CustomS
 // customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
 // customSinglyLinkedList.Remove(99); // 1 --> 10 --> 5 --> null
-customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customSinglyLinkedList.Reverse(); //16 --> 5 --> 10 --> 1 --> null
-Console.WriteLine();
+// customSinglyLinkedList.Reverse(); //16 --> 5 --> 10 --> 1 --> null
+// Console.WriteLine();
 #endregion
 
 #region [DOUBLY LIKED LISTS]

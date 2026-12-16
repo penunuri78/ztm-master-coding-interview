@@ -97,4 +97,81 @@ public partial class Arrays
 
         return maxSum;
     }
+
+    /*
+    Another example using Kadane's algorithm.
+    Best Time to Buy and Sell Stock.
+    The problem consists of finding the maximum possible profit from buying and selling a stock.
+    Given this:
+        int[] prices = { 10, 7, 9, 8, 14 };
+    At first glance, we would buy at $7 and sell at $14, making a profit of $7.
+
+    For this, we will find the max profit, including the max sum and the subarray having the max sum.
+    */
+    public static void BestTimeToBuyAndSellStock(int[] days)
+    {
+        int currentSum = days[0];
+        int maxSum = days[0];
+        int currentStart = 0;
+        int bestStart = 0;
+        int bestEnd = 0;
+        int currentSumMaxProfit = 0;
+        int maxSumMaxProfit = 0;
+
+        for (int i = 1; i < days.Length; i++)
+        {
+            if (days[i] > currentSum + days[i])
+            {
+                currentSum = days[i];
+                currentStart = i;
+            }
+            else
+            {
+                currentSum += days[i];
+            }
+
+            if (currentSum > maxSum)
+            {
+                maxSum = currentSum;
+                bestStart = currentStart;
+                bestEnd = i;
+            }
+
+            // Same operations for price Change (variations)
+            var priceChange = days[i] - days[i - 1];
+            if (priceChange > currentSumMaxProfit + priceChange)
+            {
+                currentSumMaxProfit = priceChange;
+            }
+            else
+            {
+                currentSumMaxProfit += priceChange;
+            }
+
+            if (currentSumMaxProfit > maxSumMaxProfit)
+            {
+                maxSumMaxProfit = currentSumMaxProfit;
+            }
+
+            Console.WriteLine("currentSum: " + currentSum);
+            Console.WriteLine("maxSum: " + maxSum);
+        }
+
+        Console.WriteLine();
+        Console.WriteLine($"* Max Sum: {maxSum}");
+        Console.Write($"* SubArray having the largest sum: [");
+        for (int i = bestStart; i <= bestEnd; i++)
+        {
+            Console.Write($" {days[i]}");
+            if (i < bestEnd)
+            {
+                Console.Write(", ");
+            }
+        }
+
+        Console.Write("]");
+        Console.WriteLine();
+        Console.WriteLine($"* Max Profit: {maxSumMaxProfit}");
+
+    }
 }
