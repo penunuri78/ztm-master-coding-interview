@@ -83,8 +83,11 @@ public partial class LinkedLists
             // }
 
 
+            // Better solution.
+            Tail.Next = newNode;
+            Tail = newNode;
+
             /*
-            Better solution.
             1. The constructor creates:
                 Head = Node(n)
                 Tail = Head
@@ -109,8 +112,6 @@ public partial class LinkedLists
                 So `Head.Next` does not change because of `Tail = newNode`. It changes earlier at `Tail.Next = newNode`.
             */
 
-            Tail.Next = newNode;
-            Tail = newNode;
             Length++;
 
             if (printCustomLinkedList.HasValue && printCustomLinkedList.Value)
