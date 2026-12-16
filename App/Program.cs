@@ -146,7 +146,7 @@
 #endregion
 
 #region ################################# HASH EXERCISES #############################################
-Console.WriteLine("*** HASH EXERCISES: ***");
+//Console.WriteLine("*** HASH EXERCISES: ***");
 // //var table = new CodingExercises.Hash.Hash.Custom_HashTable(2); // Simulates a collision
 // var table = new CodingExercises.Hash.Hash.Custom_HashTable(50);
 // table.Set("grapes", 10000);
@@ -162,23 +162,53 @@ Console.WriteLine("*** HASH EXERCISES: ***");
 //     Console.Write($"{gkr} ,");
 // }
 
-var naiveResult1 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 5, 1, 2, 3, 5, 1, 2, 4]); // 2
-var naiveResult2 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 1, 1, 2, 3, 5, 1, 2, 4]); // 1
-var naiveResult3 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 3, 4, 5]); // Undefined
-var naiveResult4 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([]); // Undefined
-Console.WriteLine($"FirstRecurringCharacter Naive 1: {(naiveResult1 is not null ? naiveResult1 : "Undefined")}");
-Console.WriteLine($"FirstRecurringCharacter Naive 2: {(naiveResult2 is not null ? naiveResult2 : "Undefined")}");
-Console.WriteLine($"FirstRecurringCharacter Naive 3: {(naiveResult3 is not null ? naiveResult3 : "Undefined")}");
-Console.WriteLine($"FirstRecurringCharacter Naive 4: {(naiveResult4 is not null ? naiveResult4 : "Undefined")}");
+// var naiveResult1 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 5, 1, 2, 3, 5, 1, 2, 4]); // 2
+// var naiveResult2 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 1, 1, 2, 3, 5, 1, 2, 4]); // 1
+// var naiveResult3 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([2, 3, 4, 5]); // Undefined
+// var naiveResult4 = CodingExercises.Hash.Hash.FirstRecurringCharacter_Naive([]); // Undefined
+// Console.WriteLine($"FirstRecurringCharacter Naive 1: {(naiveResult1 is not null ? naiveResult1 : "Undefined")}");
+// Console.WriteLine($"FirstRecurringCharacter Naive 2: {(naiveResult2 is not null ? naiveResult2 : "Undefined")}");
+// Console.WriteLine($"FirstRecurringCharacter Naive 3: {(naiveResult3 is not null ? naiveResult3 : "Undefined")}");
+// Console.WriteLine($"FirstRecurringCharacter Naive 4: {(naiveResult4 is not null ? naiveResult4 : "Undefined")}");
 
-var hashResult1 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 5, 1, 2, 3, 5, 1, 2, 4]); // 2
-var hashResult2 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 1, 1, 2, 3, 5, 1, 2, 4]); // 1
-var hashResult3 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 3, 4, 5]); // Undefined
-var hashResult4 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([]); // Undefined
-Console.WriteLine($"FirstRecurringCharacter Naive 1: {(hashResult1 is not null ? hashResult1 : "Undefined")}");
-Console.WriteLine($"FirstRecurringCharacter Naive 2: {(hashResult2 is not null ? hashResult2 : "Undefined")}");
-Console.WriteLine($"FirstRecurringCharacter Naive 3: {(hashResult3 is not null ? hashResult3 : "Undefined")}");
-Console.WriteLine($"FirstRecurringCharacter Naive 4: {(hashResult4 is not null ? hashResult4 : "Undefined")}");
-Console.WriteLine();
-Console.WriteLine();
+// var hashResult1 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 5, 1, 2, 3, 5, 1, 2, 4]); // 2
+// var hashResult2 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 1, 1, 2, 3, 5, 1, 2, 4]); // 1
+// var hashResult3 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([2, 3, 4, 5]); // Undefined
+// var hashResult4 = CodingExercises.Hash.Hash.FirstRecurringCharacter_WithHash([]); // Undefined
+// Console.WriteLine($"FirstRecurringCharacter Naive 1: {(hashResult1 is not null ? hashResult1 : "Undefined")}");
+// Console.WriteLine($"FirstRecurringCharacter Naive 2: {(hashResult2 is not null ? hashResult2 : "Undefined")}");
+// Console.WriteLine($"FirstRecurringCharacter Naive 3: {(hashResult3 is not null ? hashResult3 : "Undefined")}");
+// Console.WriteLine($"FirstRecurringCharacter Naive 4: {(hashResult4 is not null ? hashResult4 : "Undefined")}");
+// Console.WriteLine();
+// Console.WriteLine();
+#endregion
+
+#region ################################# LINKED LISTS EXERCISES #####################################
+Console.WriteLine("*** LINKED LISTS EXERCISES: ***");
+var customLinkedList = new CodingExercises.LinkedLists.LinkedLists.CustomSinglyLinkedList(10); // 10 --> null
+
+customLinkedList.Append(5);  // 10 --> 5 --> null
+customLinkedList.Append(16);  // 10 --> 5 --> 16 --> null
+//customLinkedList.Head!.Next = null; // Not accessible.
+
+customLinkedList.Prepend(2); // 2 --> 10 --> 5 --> 16 --> null
+//CodingExercises.LinkedLists.LinkedLists.PrintFullCustomLinkedList(customLinkedList);
+
+customLinkedList.Insert(0, 1); // 1 --> 2 --> 10 --> 5 --> 16 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Insert(1, 1); // 2 --> 1 --> 10 --> 5 --> 16 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Insert(2, 1); // 2 --> 10 --> 1 --> 5 --> 16 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Insert(3, 1); // 2 --> 10 --> 5 --> 1 --> 16 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Insert(4, 1); // 2 --> 10 --> 5 --> 16 --> 1 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Insert(99, 1); // 2 --> 10 --> 5 --> 16 --> 1 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
 #endregion

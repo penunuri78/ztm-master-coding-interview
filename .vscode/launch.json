@@ -5,10 +5,10 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "CodingExercises",
+            "name": "App",
             "type": "dotnet",
             "request": "launch",
-            "projectPath": "${workspaceFolder}/CodingExercises/CodingExercises.csproj"
+            "projectPath": "${workspaceFolder}/App/App.csproj"
         },
         {
             "name": "C#: CodingExercises.Tests [CodingExercises.Tests]",
