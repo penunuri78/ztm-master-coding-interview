@@ -184,49 +184,70 @@
 #endregion
 
 #region ################################# LINKED LISTS EXERCISES #####################################
-Console.WriteLine("*** LINKED LISTS EXERCISES: ***");
-var customLinkedList = new CodingExercises.LinkedLists.LinkedLists.CustomSinglyLinkedList(10); // 10 --> null
 
-customLinkedList.Append(5);  // 10 --> 5 --> null
-customLinkedList.Append(16);  // 10 --> 5 --> 16 --> null
-//customLinkedList.Head!.Next = null; // Not accessible.
+#region [SINGLY LIKED LISTS]
+Console.WriteLine("*** SINGLY LINKED LISTS: ***");
+var customSinglyLinkedList = new CodingExercises.LinkedLists.LinkedLists.CustomSinglyLinkedList(10); // 10 --> null
 
-customLinkedList.Prepend(2); // 2 --> 10 --> 5 --> 16 --> null
-//CodingExercises.LinkedLists.LinkedLists.PrintFullCustomLinkedList(customLinkedList);
+// customSinglyLinkedList.Append(5);  // 10 --> 5 --> null
+// customSinglyLinkedList.Append(16);  // 10 --> 5 --> 16 --> null
+// //customLinkedList.Head!.Next = null; // Not accessible.
 
-customLinkedList.Insert(0, 1); // 1 --> 2 --> 10 --> 5 --> 16 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Prepend(1); // 1 --> 10 --> 5 --> 16 --> null
+// //CodingExercises.LinkedLists.LinkedLists.PrintFullCustomLinkedList(customLinkedList);
 
-customLinkedList.Insert(1, 1); // 2 --> 1 --> 10 --> 5 --> 16 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Insert(0, 1); // 1 --> 1 --> 10 --> 5 --> 16 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Insert(2, 1); // 2 --> 10 --> 1 --> 5 --> 16 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Insert(1, 1); // 1 --> 1 --> 10 --> 5 --> 16 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Insert(3, 1); // 2 --> 10 --> 5 --> 1 --> 16 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Insert(2, 1); // 1 --> 10 --> 1 --> 5 --> 16 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Insert(4, 1); // 2 --> 10 --> 5 --> 16 --> 1 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Insert(3, 1); // 1 --> 10 --> 5 --> 1 --> 16 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Insert(99, 1); // 2 --> 10 --> 5 --> 16 --> 1 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Insert(4, 1); // 1 --> 10 --> 5 --> 16 --> 1 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Remove(0); // 10 --> 5 --> 16 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Insert(99, 1); // 1 --> 10 --> 5 --> 16 --> 1 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Remove(1); // 2 --> 5 --> 16 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Remove(0); // 10 --> 5 --> 16 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Remove(2); // 2 --> 10 --> 16 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Remove(1); // 1 --> 5 --> 16 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Remove(3); // 2 --> 10 --> 5 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Remove(2); // 1 --> 10 --> 16 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Remove(4); // 2 --> 10 --> 5 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Remove(3); // 1 --> 10 --> 5 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
 
-customLinkedList.Remove(99); // 2 --> 10 --> 5 --> null
-customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+// customSinglyLinkedList.Remove(4); // 1 --> 10 --> 5 --> null
+// customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
+
+// customSinglyLinkedList.Remove(99); // 1 --> 10 --> 5 --> null
+customSinglyLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomSinglyLinkedList();
+
+customSinglyLinkedList.Reverse(); //16 --> 5 --> 10 --> 1 --> null
+Console.WriteLine();
+#endregion
+
+#region [DOUBLY LIKED LISTS]
+// Console.WriteLine("*** DOUBLY LINKED LISTS: ***");
+// var customDoublyLinkedList = new CodingExercises.LinkedLists.LinkedLists.CustomDoublyLinkedList(10);
+
+// customDoublyLinkedList.Append(5);
+// customDoublyLinkedList.Append(16);
+
+// customDoublyLinkedList.Prepend(1);
+
+// customDoublyLinkedList.Insert(1, 99);
+
+// CodingExercises.LinkedLists.LinkedLists.PrintFullCustomDoublyLinkedList(customDoublyLinkedList);
+#endregion
+
 #endregion

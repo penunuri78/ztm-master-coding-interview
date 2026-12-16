@@ -27,6 +27,18 @@ public partial class LinkedLists
 
     public class CustomSinglyLinkedList
     {
+        public class Node
+        {
+            public int Value { get; }
+            public Node? Next { get; internal set; }
+
+            public Node(int value)
+            {
+                Value = value;
+                Next = null;
+            }
+        }
+
         public Node? Head;
         public Node? Tail;
         public int Length = 0;
@@ -39,7 +51,7 @@ public partial class LinkedLists
 
             if (printCustomLinkedList.HasValue && printCustomLinkedList.Value)
             {
-                PrintCustomLinkedList();
+                PrintCustomSinglyLinkedList();
             }
         }
 
@@ -103,7 +115,7 @@ public partial class LinkedLists
 
             if (printCustomLinkedList.HasValue && printCustomLinkedList.Value)
             {
-                PrintCustomLinkedList();
+                PrintCustomSinglyLinkedList();
             }
         }
 
@@ -122,7 +134,7 @@ public partial class LinkedLists
 
             if (printCustomLinkedList.HasValue && printCustomLinkedList.Value)
             {
-                PrintCustomLinkedList();
+                PrintCustomSinglyLinkedList();
             }
         }
 
@@ -164,16 +176,16 @@ public partial class LinkedLists
                 // }
 
                 // Course solution, using TraverseToIndex method.
-                var previousNode = TraverseToIndex(index - 1);
-                var holdingPointer = previousNode?.Next;
-                previousNode?.Next = newNode;
-                newNode.Next = holdingPointer;
+                var leadNode = TraverseToIndex(index - 1);
+                var followerNode = leadNode?.Next;
+                leadNode?.Next = newNode;
+                newNode.Next = followerNode;
 
                 Length++;
 
                 if (printCustomLinkedList.HasValue && printCustomLinkedList.Value)
                 {
-                    PrintCustomLinkedList();
+                    PrintCustomSinglyLinkedList();
                 }
             }
         }
@@ -205,7 +217,67 @@ public partial class LinkedLists
 
             if (printCustomLinkedList.HasValue && printCustomLinkedList.Value)
             {
-                PrintCustomLinkedList();
+                PrintCustomSinglyLinkedList();
+            }
+        }
+
+        public void Reverse(bool? printCustomLinkedList = true)
+        {
+            /*
+            Reverses the list in place.
+
+            - previousNode is the already-reversed part; it starts as null.
+            - currentNode is the node currently being processed.
+            - nextNode saves the rest of the original list before currentNode.Next is changed.
+
+            Each iteration redirects currentNode.Next to previousNode, then advances both
+            references using the saved nextNode. We still traverse the original list forward,
+            while reversing the direction of its links.
+
+            The original Head becomes the new Tail. When the loop ends, previousNode points
+            to the new Head.
+
+            Dry Run:
+            Input:              1 --> 10 --> 5 --> 16
+            Expected Output:    16 -> 5 -> 10 -> 1
+            -------------------
+
+            previousNode = null
+            currentNode = 1->10
+
+            1 =>	nextNode	currentNode		    previousNode
+                    10->5		1->null => 10->5	1->null
+
+            2 =>	nextNode	currentNode		    previousNode
+                    5->16		10->1 => 5-16		10->1		
+
+            2 =>	nextNode	currentNode		    previousNode
+                    16->null	5->10 => 16-null	5->10
+
+            2 =>	nextNode	currentNode		    previousNode
+                    null		16->5 => null		16->5
+
+            Head = 16-> 5 -> and so on.
+            */
+            Node? previousNode = null;
+            var currentNode = Head;
+
+            Tail = Head; // We know the last element will be the first
+
+            while (currentNode is not null)
+            {
+                var nextNode = currentNode.Next; // Keep the rest of the list
+                currentNode.Next = previousNode; // Reverse the pointer
+
+                previousNode = currentNode;       // Move previousNode ahead
+                currentNode = nextNode;           // Move currentNode ahead
+            }
+
+            Head = previousNode;
+
+            if (printCustomLinkedList.HasValue && printCustomLinkedList.Value)
+            {
+                PrintCustomSinglyLinkedList();
             }
         }
 
@@ -222,7 +294,7 @@ public partial class LinkedLists
             return currentNode;
         }
 
-        private void PrintCustomLinkedList()
+        private void PrintCustomSinglyLinkedList()
         {
             var array = new List<int>();
             var currentNode = Head;
@@ -243,7 +315,7 @@ public partial class LinkedLists
         }
     }
 
-    public static void PrintFullCustomLinkedList(CustomSinglyLinkedList customLinkedList)
+    public static void PrintFullCustomSinglyLinkedList(CustomSinglyLinkedList customLinkedList)
     {
         if (customLinkedList is null)
         {
@@ -282,12 +354,12 @@ public partial class LinkedLists
         Console.WriteLine();
     }
 
-    public static CustomSinglyLinkedList ResetCustomLinkedList()
+    public static CustomSinglyLinkedList ResetCustomSinglyLinkedList()
     {
         var customLinkedList = new CustomSinglyLinkedList(10, false);
         customLinkedList.Append(5, false);
         customLinkedList.Append(16, false);
-        customLinkedList.Prepend(2, false);
+        customLinkedList.Prepend(1, false);
         return customLinkedList;
     }
 }
