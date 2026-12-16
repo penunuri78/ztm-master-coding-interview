@@ -164,9 +164,9 @@ public partial class LinkedLists
                 // }
 
                 // Course solution, using TraverseToIndex method.
-                var leader = TraverseToIndex(index - 1);
-                var holdingPointer = leader?.Next;
-                leader?.Next = newNode;
+                var previousNode = TraverseToIndex(index - 1);
+                var holdingPointer = previousNode?.Next;
+                previousNode?.Next = newNode;
                 newNode.Next = holdingPointer;
 
                 Length++;
@@ -175,6 +175,37 @@ public partial class LinkedLists
                 {
                     PrintCustomLinkedList();
                 }
+            }
+        }
+
+        public void Remove(int index, bool? printCustomLinkedList = true)
+        {
+            if (index < 0)
+            {
+                throw new Exception("index is not a valid value.");
+            }
+
+            if (index == 0)
+            {
+                Head = Head?.Next;
+            }
+            else
+            {
+                if (index >= Length) // Fallback to always remove the last one.
+                {
+                    index = Length - 1;
+                }
+
+                var previousNode = TraverseToIndex(index - 1);
+                var nodeToRemove = previousNode?.Next;
+                previousNode?.Next = nodeToRemove?.Next;
+            }
+
+            Length--;
+
+            if (printCustomLinkedList.HasValue && printCustomLinkedList.Value)
+            {
+                PrintCustomLinkedList();
             }
         }
 

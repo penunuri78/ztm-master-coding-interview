@@ -211,4 +211,22 @@ customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList
 
 customLinkedList.Insert(99, 1); // 2 --> 10 --> 5 --> 16 --> 1 --> null
 customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Remove(0); // 10 --> 5 --> 16 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Remove(1); // 2 --> 5 --> 16 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Remove(2); // 2 --> 10 --> 16 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Remove(3); // 2 --> 10 --> 5 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Remove(4); // 2 --> 10 --> 5 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
+
+customLinkedList.Remove(99); // 2 --> 10 --> 5 --> null
+customLinkedList = CodingExercises.LinkedLists.LinkedLists.ResetCustomLinkedList();
 #endregion
