@@ -256,5 +256,59 @@
 #endregion
 
 #region ################################# TIC TAC TOE ################################################
-CodingExercises.Arrays.TicTacToe.Play();
+//CodingExercises.Arrays.TicTacToe.Play();
+#endregion
+
+#region ################################# STACKS AND QUEUES ##########################################
+Console.WriteLine();
+Console.WriteLine("**** Stack with linked list ****");
+var myStackLinkedList = new CodingExercises.StacksAndQueues.StacksAndQueues.StackWithLinkedList();
+myStackLinkedList.Peek();
+myStackLinkedList.Pop();
+myStackLinkedList.Push(10);
+myStackLinkedList.Push(20);
+myStackLinkedList.Push(30);
+myStackLinkedList.Pop();
+myStackLinkedList.Pop();
+myStackLinkedList.Pop();
+myStackLinkedList.Pop();
+
+Console.WriteLine();
+Console.WriteLine("**** Stack with arrays ****");
+var myStackArray = new CodingExercises.StacksAndQueues.StacksAndQueues.StackWithArrays();
+myStackArray.Peek();
+myStackArray.Pop();
+myStackArray.Push(10);
+myStackArray.Push(20);
+myStackArray.Push(30);
+myStackArray.Pop();
+myStackArray.Pop();
+myStackArray.Pop();
+myStackArray.Pop();
+
+Console.WriteLine();
+Console.WriteLine("**** Queues with linked list ****");
+var myQueueLinkedList = new CodingExercises.StacksAndQueues.StacksAndQueues.QueueWithLinkedList();
+myQueueLinkedList.Peek();
+myQueueLinkedList.Dequeue();
+myQueueLinkedList.Enqueue(10);
+myQueueLinkedList.Enqueue(20);
+myQueueLinkedList.Enqueue(30);
+myQueueLinkedList.Dequeue();
+myQueueLinkedList.Dequeue();
+myQueueLinkedList.Dequeue();
+myQueueLinkedList.Dequeue();
+
+Console.WriteLine();
+Console.WriteLine("**** Queues with stacks ****");
+var myQueueStack = new CodingExercises.StacksAndQueues.StacksAndQueues.QueueWithStack();
+myQueueStack.Peek();
+myQueueStack.Pop();
+myQueueStack.Push(10);
+myQueueStack.Push(20);
+myQueueStack.Push(30);
+myQueueStack.Pop();
+myQueueStack.Pop();
+myQueueStack.Pop();
+myQueueStack.Pop();
 #endregion
