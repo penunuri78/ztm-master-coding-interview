@@ -189,7 +189,6 @@
 #endregion
 
 #region ################################# LINKED LISTS EXERCISES #####################################
-
 #region [SINGLY LIKED LISTS]
 // Console.WriteLine("*** SINGLY LINKED LISTS: ***");
 // var customSinglyLinkedList = new CodingExercises.LinkedLists.LinkedLists.CustomSinglyLinkedList(10); // 10 --> null
@@ -254,5 +253,8 @@
 
 // CodingExercises.LinkedLists.LinkedLists.PrintFullCustomDoublyLinkedList(customDoublyLinkedList);
 #endregion
+#endregion
 
+#region ################################# TIC TAC TOE ################################################
+CodingExercises.Arrays.TicTacToe.Play();
 #endregion
