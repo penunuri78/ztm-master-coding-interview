@@ -314,23 +314,57 @@
 #endregion
 
 #region ################################# BINARY TREES ###############################################
-Console.WriteLine();
-Console.WriteLine("**** Binary Search Trees ****");
-var tree = new CodingExercises.Trees.Trees.BinarySearchTree<int>();
-tree.Insert(9);
-tree.Insert(4);
-tree.Insert(6);
-tree.Insert(20);
-tree.Insert(170);
-tree.Insert(15);
-tree.Insert(1);
-tree.PrintCanvas();
+// Console.WriteLine();
+// Console.WriteLine("**** Binary Search Trees ****");
+// var tree = new CodingExercises.Trees.Trees.BinarySearchTree<int>();
+// tree.Insert(9);
+// tree.Insert(4);
+// tree.Insert(6);
+// tree.Insert(20);
+// tree.Insert(170);
+// tree.Insert(15);
+// tree.Insert(1);
+// tree.PrintCanvas();
+
+// // Console.WriteLine();
+// // var node = tree.Lookup(15);
+// // tree.PrintNodeJson(node);
 
 // Console.WriteLine();
-// var node = tree.Lookup(15);
-// tree.PrintNodeJson(node);
+// tree.Remove(0);
+// tree.PrintCanvas();
+#endregion
 
+#region ################################# GRAPHS #####################################################
 Console.WriteLine();
-tree.Remove(0);
-tree.PrintCanvas();
+Console.WriteLine("**** Graphs ****");
+
+var myGraph = new CodingExercises.Graphs.Graphs.Graph<string>();
+myGraph.AddVertex("0");
+myGraph.AddVertex("1");
+myGraph.AddVertex("2");
+myGraph.AddVertex("3");
+myGraph.AddVertex("4");
+myGraph.AddVertex("5");
+myGraph.AddVertex("6");
+myGraph.AddEdge("0", "1");
+myGraph.AddEdge("0", "2");
+myGraph.AddEdge("1", "2");
+myGraph.AddEdge("1", "3");
+myGraph.AddEdge("2", "4");
+myGraph.AddEdge("3", "4");
+myGraph.AddEdge("4", "5");
+myGraph.AddEdge("5", "6");
+
+myGraph.ShowConnections();
+/* It should print:
+    0 --> 1 | 2
+    1 --> 3 | 2 | 0
+    2 --> 4 | 1 | 0
+    3 --> 1 | 4
+    4 --> 3 | 2 | 5
+    5 --> 4 | 6
+    6 --> 5
+*/
+
 #endregion
